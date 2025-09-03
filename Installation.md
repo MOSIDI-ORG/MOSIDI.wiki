@@ -5,7 +5,7 @@ The project is composed of different components including Vuejs frontend, Python
 The project can be cloned as follows in terminal, locally using git which must be installed locally:
 
 ```
-git clone https://github.com/FH-Potsdam/innowest.git
+https://github.com/MOSIDI-ORG/MOSIDI.git
 ```
 
 Then, navigate to the innowest root directory:
