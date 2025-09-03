@@ -10,7 +10,7 @@ https://github.com/MOSIDI-ORG/MOSIDI.git
 
 Then, navigate to the innowest root directory:
 ```
-cd innowest
+cd MOSIDI
 ```
 
 # Installing frontend
