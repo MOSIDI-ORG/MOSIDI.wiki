@@ -165,7 +165,7 @@ localhost:7800
 ```
 # Installing Geoserver
 
-Geoserver is used for hosting the geodata stored in PostGIS. After locally installing GeoServer, the PostGIS layers need to be imported as vector layers inside a workspace, for example, "brandenburg". For calling the requested tables and generating vector tile from Geoserver, the frontend uses .env.development file in which you may store the following information:
+GeoServer is used to host geodata stored in PostGIS. After installing GeoServer locally, the PostGIS layers must be imported as vector layers within a workspace (e.g., "brandenburg"). To request tables and generate vector tiles from GeoServer, the frontend relies on the .env.development file, which can store the following configuration:
 
  
 ```
