@@ -180,7 +180,7 @@ VUE_APP_GEOSERVER_PASSWORD = 'geoserver_password'
 
 # Environmental Variables
 
-The environmental variables are set for saving Geoserver and PostgreSQL credentials. The variable (```.env```) is set at the root of the project directory
+The environmental variables are set for saving Geoserver and PostgreSQL credentials and need to be set at the root directory of the application (MOSIDI/). The variable (```.env```) is set at the root of the project directory
 
 ```
 POSTGRES_USER=postgres_username
