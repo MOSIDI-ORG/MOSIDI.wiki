@@ -163,3 +163,18 @@ The pg_tileserv can be accessible in the browser at the following link:
 ```
 localhost:7800
 ```
+# Installing Geoserver
+
+Geoserver is used for hosting the geodata stored in PostGIS. After locally installing GeoServer, the PostGIS layers need to be imported as vector layers inside a workspace, for example, "brandenburg". For calling the requested tables and generating vector tile from Geoserver, the frontend uses .env.development file in which you may store the following information:
+
+ 
+```
+VUE_APP_BASE_URI = "http://127.0.0.1:5000"
+VUE_APP_TILE_SERVER_URL = "http://127.0.0.1:7800"
+VUE_APP_GEOSERVER_URL = "local_geoserver_url: for instance http://127.0.0.1:8082"
+VUE_APP_GEOSERVER_USERNAME = 'geoserver_username'
+VUE_APP_GEOSERVER_PASSWORD = 'geoserver_password'
+
+
+```
+
