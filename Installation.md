@@ -178,3 +178,24 @@ VUE_APP_GEOSERVER_PASSWORD = 'geoserver_password'
 
 ```
 
+# Environmental Variables
+
+The environmental variables are set for saving Geoserver and PostgreSQL credentials. The variable (```.env```) is set at the root of the project directory
+
+```
+POSTGRES_USER=postgres_username
+POSTGRES_PASSWORD=postgres_password
+POSTGRES_DB=brandenburg
+POSTGRES_PORT=5432
+POSTGRES_HOST=brandenburg_db
+GEOSERVER_ADMIN=geoserver_admin
+GEOSERVER_PASSWORD=geoserver_password
+DEMOGRAPHIC_DATA_FILES_PATH='/app/data/demographic_data'
+
+```
+
+the ```pg_tileserv.env``` is set to save the credentials for tileserver:
+
+```
+DATABASE_URL=postgres://postgres_username:postgres_password@brandenburg_db/brandenburg
+```
