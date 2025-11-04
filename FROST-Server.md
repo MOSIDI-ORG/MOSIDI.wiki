@@ -73,3 +73,5 @@ Using GET request, gets you a list of existing entities, with POST new entities 
   "Datastream": {"@iot.id": 999}
 }
 ```
+
+If you are sending your data from TTN, use this middleware to forward your data to the frost server, as TTN is incompatible with FROST (as far as we have figured out). We are hosting this simple script on DENO: https://github.com/FH-Potsdam/ttn-to-frost-forwarder/
