@@ -25,7 +25,7 @@ Using GET request, gets you a list of existing entities, with POST new entities 
 	},
 	"Things": [
 		{
-			"@iot.id": YOUR_THINK_ID
+			"@iot.id": 999
 		}
 	]
 }
