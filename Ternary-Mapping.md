@@ -1,7 +1,7 @@
 # Ternary Map Data Preparation Function
 ## Definition
 
-A ternary map, or ternary plot, is a triangular graphical representation used to visualize the composition of systems with three components, where the sum of components is constant (usually 100%). For doing so, the components are needed to be normalised.
+A ternary map, or ternary plot, is a triangular graphical representation used to visualize the composition of systems with three components, where the sum of components is constant (usually 100%). For doing so, the components need to be normalised.
 
 ## Overview
 
