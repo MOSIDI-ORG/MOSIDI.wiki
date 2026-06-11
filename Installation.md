@@ -171,6 +171,9 @@ To do so, import the PostGIS data source. Then publish the following geometries:
 * Bundesländer
 * Landkreise
 * Gemeindeebene
+<img width="976" height="303" alt="Screenshot 2026-06-11 at 10 36 24" src="https://github.com/user-attachments/assets/4982a027-92f2-4194-9a4c-0fe2938fe088" />
+
+There is no need to define .sld style for the listed layers.
 
 To request tables and generate vector tiles from GeoServer, the frontend relies on the .env.development file located at the root directory of the frontend (MOSIDI/services/frontend), which can store the following configuration:
 
